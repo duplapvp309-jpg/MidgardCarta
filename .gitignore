@@ -1,0 +1,14 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+
+# Maven local
+apache-maven-3.9.6/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,90 @@
+# ══════════════════════════════════════════════
+#        MidgardCorreio - Configuração
+# ══════════════════════════════════════════════
+
+settings:
+  cooldown: 10                    # Cooldown em segundos entre envios de cartas
+  max-message-length: 256         # Tamanho máximo da mensagem
+  max-mailbox-size: 100           # Máximo de cartas por jogador
+  auto-save-delay: 5              # Delay em segundos para agrupar saves (evita lag)
+  log-enabled: true               # Ativar logs de cartas em arquivo
+
+  # Material que o jogador precisa segurar para enviar carta
+  letter-send-material: BOOK
+
+  # Materiais das cartas na GUI do correio
+  letter-unread-material: BOOK    # Carta não lida
+  letter-read-material: MAP       # Carta lida
+
+# ══════════════════════════════════════════════
+#              Mensagens (use & para cores)
+#  Placeholders: {time}, {target}, {sender},
+#  {count}, {max}
+# ══════════════════════════════════════════════
+messages:
+  prefix: "&e[Correio] "
+  only-players: "&cApenas jogadores podem enviar cartas."
+  usage: "&cUso correto: /carta <jogador> <mensagem...>"
+  cooldown-wait: "&cAguarde {time} segundos para enviar outra carta."
+  no-paper: "&cVocê precisa segurar o item correto na mão para enviar uma carta."
+  player-not-found: "&cJogador não encontrado ou nunca entrou no servidor."
+  player-ignored: "&cEste jogador silenciou o correio e não pode receber cartas."
+  self-send: "&cVocê não pode enviar cartas para si mesmo."
+  mailbox-full: "&cA caixa de correio do destinatário está cheia!"
+  message-too-long: "&cSua mensagem é muito longa! Máximo: {max} caracteres."
+  sent-success: "&aCarta enviada para {target} com sucesso!"
+  received: "&aVocê recebeu uma nova carta de &f{sender}&a!"
+  letter-deleted: "&cCarta apagada."
+  all-read-deleted: "&c{count} carta(s) lida(s) apagadas."
+  all-deleted: "&4{count} carta(s) apagadas permanentemente."
+  silence-on: "&cCorreio silenciado. Você não receberá novas cartas."
+  silence-off: "&aCorreio ativado. Agora você receberá cartas."
+  mute-on: "&cNotificações de correio desativadas."
+  mute-off: "&aNotificações de correio ativadas."
+  no-mail: "&7Sua caixa de correio está vazia."
+  join-notification:
+    - "&e━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&6✉ Correio &8│ &fVocê tem &a{count} &fcarta(s) não lida(s)!"
+    - "&fDigite &b/correio &fpara ler."
+    - "&e━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+  # Mensagens da GUI (exibidas dentro do inventário)
+  gui:
+    title: "&8✉ Correio"
+    letter-name-unread: "&6Carta de: &f{sender}"
+    letter-name-read: "&7Carta de: &f{sender}"
+    letter-lore-status-read: "&7Status: &aLida ✔"
+    letter-lore-status-unread: "&7Status: &cNão lida ✘"
+    letter-lore-click-read: "&eClique Esquerdo &8→ &7Ler carta"
+    letter-lore-click-delete: "&cClique Direito &8→ &7Apagar carta"
+    close-button: "&cFechar"
+    prev-page: "&a◀ Página Anterior"
+    next-page: "&aPróxima Página ▶"
+    info-title: "&6✉ Informações do Correio"
+    delete-read-button: "&cApagar Todas as Lidas"
+    delete-all-button: "&4&lApagar TODAS as Cartas"
+    silence-on-button: "&aAtivar Correio"
+    silence-off-button: "&cSilenciar Correio"
+    mute-on-button: "&aAtivar Notificações"
+    mute-off-button: "&cDesativar Notificações"
+    filter-all: "&fFiltro: Todas"
+    filter-read: "&aFiltro: Lidas"
+    filter-unread: "&cFiltro: Não Lidas"
+    confirm-title-all: "&4&l⚠ Apagar TODAS as cartas?"
+    confirm-title-read: "&c&l⚠ Apagar cartas lidas?"
+    confirm-yes: "&a&l✔ Confirmar"
+    confirm-no: "&c&l✘ Cancelar"
+
+  # Mensagem ao ler a carta no chat
+  read-header: "&e━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  read-from: "&6✉ Carta de &f{sender}"
+  read-footer: "&e━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+  # Mensagem de ajuda
+  help:
+    - "&e━━━━━━━ &6✉ MidgardCorreio &e━━━━━━━"
+    - "&b/carta <jogador> <mensagem> &8- &7Envia uma carta"
+    - "&b/correio &8- &7Abre sua caixa de correio"
+    - "&b/correio silenciar &8- &7Bloqueia/desbloqueia cartas"
+    - "&b/correio ajuda &8- &7Mostra esta ajuda"
+    - "&e━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

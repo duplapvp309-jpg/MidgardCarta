@@ -1,0 +1,23 @@
+name: MidgardCorreio
+version: Beta
+main: com.exemplo.correio.CorreioPlugin
+api-version: 1.21
+author: KLW_
+permissions:
+  correio.use:
+    description: Permite usar o sistema de correio.
+    default: true
+  correio.admin:
+    description: Permite gerenciar cartas de outros.
+    default: op
+commands:
+  carta:
+    description: Envia uma carta para um jogador.
+    usage: /carta <jogador> <mensagem>
+    aliases: [ct]
+    permission: correio.use
+  correio:
+    description: Abre sua caixa de correio.
+    usage: /correio
+    aliases: [cr]
+    permission: correio.use
